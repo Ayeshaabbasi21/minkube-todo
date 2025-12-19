@@ -1,4 +1,4 @@
-# Simple Todo App with MongoDB, Express.js and Node.js
+# Simple Todoo App with MongoDB, Express.js and Node.jsss
 The ToDo app uses the following technologies and javascript libraries:
 * MongoDB
 * Express.js
@@ -10,6 +10,8 @@ The ToDo app uses the following technologies and javascript libraries:
 * mongoose
 * bcryptjs
 * passport
+* todo
+* ookk
 
 ## What is this?
 A simple todo app. Based on the tutorial session of Brad Traversy.

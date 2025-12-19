@@ -1,14 +1,13 @@
 {{#each errors}}
   <div class="alert alert-danger">{{text}}</div>
-{{else}}
 {{/each}}
 
 <div class="card card-body">
   <h3>Todo</h3>
-  <form action="/todos" method="post">
+  <form action="/todos" method="POST">
     <div class="form-group">
       <label for="title">Title</label>
-      <input class="form-control" name="title" type="text" required>
+      <input class="form-control" name="title" type="text">
     </div>
     <div class="form-group">
       <label for="duedate">Due Date</label>
@@ -16,7 +15,7 @@
     </div>
     <div class="form-group">
       <label for="details">Details</label>
-      <textarea class="form-control" name="details" required></textarea>
+      <textarea class="form-control" name="details"></textarea>
     </div>
     <button type="submit" class="btn btn-dark">Submit</button>
   </form>
